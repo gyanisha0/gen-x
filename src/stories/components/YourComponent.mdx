@@ -1,0 +1,49 @@
+import { Meta } from '@storybook/blocks';
+
+{/* Import your component documentation */}
+import * as ComponentStories from './YourComponent.stories';
+
+<Meta of={ComponentStories} />
+
+# YourComponent
+
+A brief description of your component and its purpose.
+
+## Usage
+
+```tsx
+import { YourComponent } from '@/components/shared/YourComponent';
+
+function Example() {
+  return <YourComponent />;
+}
+```
+
+## Props
+
+| Prop | Type | Default | Description |
+|------|------|---------|-------------|
+| `prop1` | `string` | `undefined` | Description of prop1 |
+| `prop2` | `number` | `0` | Description of prop2 |
+
+## Examples
+
+### Basic Usage
+
+<Example of={ComponentStories.Default} />
+
+### With Custom Props
+
+Add more examples here...
+
+## Accessibility
+
+Describe any accessibility features or considerations.
+
+## Testing
+
+Describe how to test the component and any testing considerations.
+
+## Related Components
+
+List any related components that might be useful to know about.
